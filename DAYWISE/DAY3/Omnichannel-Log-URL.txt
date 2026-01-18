@@ -1,0 +1,52 @@
+Microsoft logo (PNG):
+https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg
+
+Dynamics 365 logo (PNG):
+https://upload.wikimedia.org/wikipedia/commons/6/6e/Microsoft_Dynamics_365_Logo.png
+
+Azure logo (PNG):
+https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg
+
+Sample company placeholder (PNG):
+https://dummyimage.com/100x100/000/fff.png&text=Logo
+
+
+=================================================================
+
+
+Your draft is already quite clear and professional! I've polished it slightly for tone, formatting, and consistency. Here's the **refined version** of your email:
+
+---
+
+**Subject:** Re: CRM Training – Capstone, Labs & Support Session
+
+Hi Karthik,
+
+Thank you for the update.
+
+As discussed, please find my responses below in blue:
+
+1. **Trainer Feedback & Continuation:**
+   I'm glad to hear the team found the sessions valuable.
+   I’m happy to continue with the upcoming CRM capability-building sessions and will look out for the calendar invites.
+
+2. **Capstone Project (Oct 6–13):**
+   I’ll finalize and share two capstone project options (based on our earlier discussions) by EOD today for client review.
+
+3. **Additional Labs (Oct 6–13):**
+   Labs will be available for all 23 participants during the period from October 6th to 13th.[From 6th Monday , 7th Tueday, 8th Wednesday, 9th Thursday, 10th Friday, 11th(Saturday), 12th(Sunday), 13th Monday  total = 8 Days - Unlimited Labs - 24*7 Available]
+
+4. **Cost Consideration for Early Lab Issues:**
+   Understood. We had provided the labs in advance on **Sunday, September 28**, and communicated this to participants during Day 3 of the session.
+   This was done to compensate for the Day 1 onboarding delays and to ensure uninterrupted practice access for all 23 participants.
+   I hope this proactive measure is taken into account. Please let me know if any further clarification is needed.
+
+5. **Support Session – Wed, 9 Oct, 5:00–6:00 PM IST:**
+   I confirm my availability for the support session on 9th October, from 5:00 to 6:00 PM IST.
+
+Please feel free to reach out if any additional inputs are required.
+
+Best regards,
+Shashikanth B
+
+-
